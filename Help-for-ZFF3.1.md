@@ -1,0 +1,13 @@
+# 欢迎使用LanGong-ZFF游戏
+
+### 本文档是帮助使用ZFF3.1游戏
+
+1. 先下载zff-installer.exe
+2. 运行zff-installer.exe
+3. 按照要求输入信息
+4. 完成下载
+5. 进入游戏，并创建用户，游戏启动失败请feedback LanGongINC@yeah.net
+
+现在可以进入游戏游玩了！
+
+讨论、评论请移步至 LanGongINC@yeah.net
